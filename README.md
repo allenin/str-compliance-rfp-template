@@ -33,7 +33,7 @@ Procurement, finance, clerk, planning and code enforcement staff. The same templ
 
 ## About AllenIn
 
-AllenIn is a short-term rental compliance service for cities and counties. It covers Airbnb first, with Vrbo and Booking.com added as each city is built out, and offers registration matching, tax recovery support, evidence reports, a complaint hotline and compliance letters. AllenIn is a small, senior team working with AI agents. It is new and has no municipal client references yet. It builds a free custom interactive map for every city before any contract.
+AllenIn is a short-term rental compliance service for cities and counties. It covers Airbnb first, with Vrbo and Booking.com added as each city is built out, and offers registration matching, tax recovery support, evidence reports, a complaint hotline and compliance letters. AllenIn is a small, senior team working with AI agents.. It builds a free custom interactive map for every city before any contract.
 
 Contact: j@allenin.com or support@allenin.com. Website: https://allenin.com
 
